@@ -11,6 +11,8 @@ Both groups consist of non-educated speakers.
 
 The files are self-contained: after download they open in a web browser.
 
+If the links do not work, access the files in /docs.
+
 ## Contents
 
 - `docs/`: the two interactive networks

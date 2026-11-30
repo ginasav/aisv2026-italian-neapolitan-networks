@@ -4,8 +4,8 @@
 
 ## View the networks
 
-- [Women (n = 30)](https://ginasav.github.io/aisv2026-neapolitan-networks/network_women.html)
-- [Men (n = 30)](https://ginasav.github.io/aisv2026-neapolitan-networks/network_men.html)
+- [Women (n = 30)](https://ginasav.github.io/aisv2026-italian-neapolitan-networks/network_women.html)
+- [Men (n = 30)](https://ginasav.github.io/aisv2026-italian-neapolitan-networks/network_men.html)
 
 Both groups consist of non-educated speakers.
 

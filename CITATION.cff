@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use these networks, please cite the associated paper."
+title: "Neapolitan Italian pronunciation networks: women and men (AISV 2026)"
+type: dataset
+license: CC-BY-4.0
+version: "1.0.0"
+authors:
+  - family-names: Saviano
+    given-names: Gina
+    affiliation: "Linguistics Department, Ghent University, Belgium"
+    orcid: "https://orcid.org/0009-0001-2008-6601"
+  - family-names: Magistro
+    given-names: Giuseppe
+    affiliation: "Linguistics Department, Ghent University, Belgium"
+    orcid: "https://orcid.org/0000-0002-0272-741X"
+  - family-names: Crocco
+    given-names: Claudia
+    affiliation: "Linguistics Department, Ghent University, Belgium"
+    orcid: "https://orcid.org/0000-0003-1099-956X"
+preferred-citation:
+  type: article
+  title: "A network analysis of Neapolitan Italian pronunciation: a first investigation on the role of gender"
+  journal: "Studi AISV"
+  volume: 15
+  year: 2026
+  authors:
+    - family-names: Saviano
+      given-names: Gina
+      affiliation: "Linguistics Department, Ghent University, Belgium"
+      orcid: "https://orcid.org/0009-0001-2008-6601"
+    - family-names: Magistro
+      given-names: Giuseppe
+      affiliation: "Linguistics Department, Ghent University, Belgium"
+      orcid: "https://orcid.org/0000-0002-0272-741X"
+    - family-names: Crocco
+      given-names: Claudia
+      affiliation: "Linguistics Department, Ghent University, Belgium"
+      orcid: "https://orcid.org/0000-0003-1099-956X"

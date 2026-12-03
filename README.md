@@ -34,4 +34,4 @@ Gina Saviano is a PhD fellow of the Research Foundation – Flanders (FWO), gran
 
 ## Licence
 
-The networks and documentation are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The HTML files embed the [vis-network](https://github.com/visjs/vis-network) library, which keeps its own licence (Apache 2.0 or MIT).
+The networks and documentation are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The HTML files embed the [vis-network](https://github.com/visjs/vis-network) library, which keeps its own licence.
